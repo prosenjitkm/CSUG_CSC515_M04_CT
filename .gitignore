@@ -1,0 +1,15 @@
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE files
+.idea/
+
+# Generated outputs
+filter_comparison.png
+filter_processing.log
+
